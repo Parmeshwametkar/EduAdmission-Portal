@@ -1,0 +1,6 @@
+{
+  "name": "EduAdmission Portal",
+  "description": "An Enterprise College Admission Management System featuring multi-role workflows, digital document submission, mock fee payment checkouts, customizable course parameters, audit logs, and an integrated AI Admissions Counselor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
